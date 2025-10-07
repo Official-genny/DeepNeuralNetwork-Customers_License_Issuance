@@ -1,0 +1,38 @@
+# Python / env
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Notebooks output
+.ipynb_checkpoints/
+
+# Logs & tmp
+*.log
+*.tmp
+
+# Input data (optional: remove if you WANT to upload small sample CSVs)
+input/*.csv
+
+# Trained model artifacts — DO NOT push big model files
+output/dnn-model/
+output/*.pb
+output/*.pbtxt
+output/*.h5
+output/*.ckpt
+output/*.index
+output/*.data-*
+
+# If you have any other large folders
+models/
+weights/
